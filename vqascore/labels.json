@@ -1,0 +1,372 @@
+{
+  "cam_motion.steadiness_and_movement.moving_camera": {
+    "label": "cam_motion.steadiness_and_movement.moving_camera",
+    "label_name": "Moving Camera",
+    "definition": "Is there any camera movement?"
+  },
+  "cam_motion.steadiness_and_movement.clear_moving_camera": {
+    "label": "cam_motion.steadiness_and_movement.clear_moving_camera",
+    "label_name": "Clearly Moving Camera",
+    "definition": "Does the camera have noticeable motion beyond minor shake or wobble?"
+  },
+  "cam_motion.steadiness_and_movement.stable_camera": {
+    "label": "cam_motion.steadiness_and_movement.stable_camera",
+    "label_name": "Stable Camera Motion",
+    "definition": "Is the camera movement smooth and stable?"
+  },
+  "cam_motion.motion_complexity.is_complex_motion": {
+    "label": "cam_motion.motion_complexity.is_complex_motion",
+    "label_name": "Is Complex Motion",
+    "definition": "Does the camera show complex motion, such as moving in conflicting directions, or showing different motions at different times, or having multiple movements at different speeds, or is its motion unclear?"
+  },
+  "cam_motion.steadiness_and_movement.very_stable_camera": {
+    "label": "cam_motion.steadiness_and_movement.very_stable_camera",
+    "label_name": "Very Stable Camera Motion",
+    "definition": "Is the camera movement exceptionally smooth and highly stable?"
+  },
+  "cam_motion.motion_complexity.is_simple_motion": {
+    "label": "cam_motion.motion_complexity.is_simple_motion",
+    "label_name": "Is Simple Motion",
+    "definition": "Does the camera show simple motion, such as moving in a single direction, maintaining a consistent speed, or following a clear and predictable path?"
+  },
+  "cam_motion.scene_movement.mostly_static_scene": {
+    "label": "cam_motion.scene_movement.mostly_static_scene",
+    "label_name": "Mostly Static Scene",
+    "definition": "Is the scene in the video mostly static with minimal movement?"
+  },
+  "cam_motion.steadiness_and_movement.shaky_camera": {
+    "label": "cam_motion.steadiness_and_movement.shaky_camera",
+    "label_name": "Shaky Camera",
+    "definition": "Does the camera show any vibrations, shaking, or wobbling?"
+  },
+  "cam_motion.scene_movement.dynamic_scene": {
+    "label": "cam_motion.scene_movement.dynamic_scene",
+    "label_name": "Dynamic Scene",
+    "definition": "Is the scene in the video dynamic?"
+  },
+  "cam_motion.ground_centric_movement.forward.has_forward_wrt_ground_birds_worms_included": {
+    "label": "cam_motion.ground_centric_movement.forward.has_forward_wrt_ground_birds_worms_included",
+    "label_name": "Has Forward Movement (Relative to Ground, Bird\u2019s/Worm\u2019s Eye Views Included)",
+    "definition": "Does the camera move forward (not zooming in) in the scene, or move north if it's a bird's eye view, or move south if it's a worm's eye view?"
+  },
+  "cam_motion.object_centric_movement.track_shot": {
+    "label": "cam_motion.object_centric_movement.track_shot",
+    "label_name": "Tracking Shot",
+    "definition": "Is it a tracking shot?"
+  },
+  "cam_motion.camera_centric_movement.forward.has_forward_wrt_camera": {
+    "label": "cam_motion.camera_centric_movement.forward.has_forward_wrt_camera",
+    "label_name": "Has Forward Movement (Relative to Camera)",
+    "definition": "Does the camera move forward (not zooming in) with respect to the initial frame?"
+  },
+  "cam_motion.steadiness_and_movement.fixed_camera": {
+    "label": "cam_motion.steadiness_and_movement.fixed_camera",
+    "label_name": "Fixed Camera (Stable)",
+    "definition": "Is the camera completely still without any motion or shaking?"
+  },
+  "cam_motion.motion_complexity.is_minor_motion": {
+    "label": "cam_motion.motion_complexity.is_minor_motion",
+    "label_name": "Has Minor Motion",
+    "definition": "Is the camera motion minimal, hard to discern, or very subtle?"
+  },
+  "cam_motion.scene_movement.static_scene": {
+    "label": "cam_motion.scene_movement.static_scene",
+    "label_name": "Static Scene",
+    "definition": "Is the scene in the video completely static?"
+  },
+  "cam_motion.steadiness_and_movement.fixed_camera_with_shake": {
+    "label": "cam_motion.steadiness_and_movement.fixed_camera_with_shake",
+    "label_name": "Fixed Camera (Somewhat Shaky)",
+    "definition": "Is the camera stationary with minor vibrations or shaking?"
+  },
+  "cam_motion.ground_centric_movement.backward.has_backward_wrt_ground_birds_worms_included": {
+    "label": "cam_motion.ground_centric_movement.backward.has_backward_wrt_ground_birds_worms_included",
+    "label_name": "Has Backward Movement (Relative to Ground, Bird's/Worm's Eye Views Included)",
+    "definition": "Does the camera move backward (not zooming out) in the scene, or move south if it's a bird's eye view, or move north if it's a worm's eye view?"
+  },
+  "cam_motion.camera_centric_movement.pan_left.has_pan_left": {
+    "label": "cam_motion.camera_centric_movement.pan_left.has_pan_left",
+    "label_name": "Has Pan Left Movement",
+    "definition": "Does the camera pan left in the scene?"
+  },
+  "cam_motion.steadiness_and_movement.very_shaky_camera": {
+    "label": "cam_motion.steadiness_and_movement.very_shaky_camera",
+    "label_name": "Very Shaky Camera",
+    "definition": "Does the camera show noticable vibrations, shaking, or wobbling?"
+  },
+  "cam_motion.camera_centric_movement.pan_right.has_pan_right": {
+    "label": "cam_motion.camera_centric_movement.pan_right.has_pan_right",
+    "label_name": "Has Pan Right Movement",
+    "definition": "Does the camera pan right in the scene?"
+  },
+  "cam_motion.ground_centric_movement.downward.has_downward_wrt_ground_birds_worms_included": {
+    "label": "cam_motion.ground_centric_movement.downward.has_downward_wrt_ground_birds_worms_included",
+    "label_name": "Has Downward Movement (Relative to Ground, Bird's/Worm's Eye Views Included)",
+    "definition": "Does the camera move downward (not tilting down) in the scene, or move west if it's a bird's eye view, or move east if it's a worm's eye view?"
+  },
+  "cam_motion.camera_centric_movement.rightward.has_rightward": {
+    "label": "cam_motion.camera_centric_movement.rightward.has_rightward",
+    "label_name": "Has Rightward Movement",
+    "definition": "Does the camera move right in the scene?"
+  },
+  "cam_motion.steadiness_and_movement.slow_moving_camera": {
+    "label": "cam_motion.steadiness_and_movement.slow_moving_camera",
+    "label_name": "Slowly Moving Camera",
+    "definition": "Does the camera have noticeable motion but at a slow motion speed?"
+  },
+  "cam_motion.camera_centric_movement.backward.has_backward_wrt_camera": {
+    "label": "cam_motion.camera_centric_movement.backward.has_backward_wrt_camera",
+    "label_name": "Has Backward Movement (Relative to Camera)",
+    "definition": "Does the camera move backward (not zooming out) with respect to the initial frame?"
+  },
+  "cam_motion.ground_centric_movement.upward.has_upward_wrt_ground_birds_worms_included": {
+    "label": "cam_motion.ground_centric_movement.upward.has_upward_wrt_ground_birds_worms_included",
+    "label_name": "Has Upward Movement (Relative to Ground, Bird's/Worm's Eye Views Included)",
+    "definition": "Does the camera move upward (not tilting up) in the scene, or move east if it's a bird's eye view, or move west if it's a worm's eye view?"
+  },
+  "cam_motion.camera_centric_movement.leftward.has_leftward": {
+    "label": "cam_motion.camera_centric_movement.leftward.has_leftward",
+    "label_name": "Has Leftward Movement",
+    "definition": "Does the camera move left in the scene?"
+  },
+  "cam_motion.arc_crane_movement.arc_counterclockwise.has_arc_counterclockwise": {
+    "label": "cam_motion.arc_crane_movement.arc_counterclockwise.has_arc_counterclockwise",
+    "label_name": "Has Counterclockwise Arc Movement",
+    "definition": "Does the camera move in a counterclockwise arc?"
+  },
+  "cam_motion.arc_crane_movement.arc_clockwise.has_arc_clockwise": {
+    "label": "cam_motion.arc_crane_movement.arc_clockwise.has_arc_clockwise",
+    "label_name": "Has Clockwise Arc Movement",
+    "definition": "Does the camera move in a clockwise arc?"
+  },
+  "cam_motion.steadiness_and_movement.fast_moving_camera": {
+    "label": "cam_motion.steadiness_and_movement.fast_moving_camera",
+    "label_name": "Fast Moving Camera",
+    "definition": "Does the camera have noticeable motion at a fast speed?"
+  },
+  "cam_motion.camera_centric_movement.tilt_up.has_tilt_up": {
+    "label": "cam_motion.camera_centric_movement.tilt_up.has_tilt_up",
+    "label_name": "Has Tilt Up Movement",
+    "definition": "Does the camera tilt up in the scene?"
+  },
+  "cam_motion.camera_centric_movement.tilt_down.has_tilt_down": {
+    "label": "cam_motion.camera_centric_movement.tilt_down.has_tilt_down",
+    "label_name": "Has Tilt Down Movement",
+    "definition": "Does the camera tilt down in the scene?"
+  },
+  "cam_motion.camera_centric_movement.zoom_out.has_zoom_out": {
+    "label": "cam_motion.camera_centric_movement.zoom_out.has_zoom_out",
+    "label_name": "Has Zoom Out (Relative to Camera)",
+    "definition": "Does the camera zoom out rather than physically moving backward?"
+  },
+  "cam_motion.object_centric_movement.side_tracking_shot": {
+    "label": "cam_motion.object_centric_movement.side_tracking_shot",
+    "label_name": "Side Tracking Shot",
+    "definition": "Is it a tracking shot with the camera moving from the side to follow the subject?"
+  },
+  "cam_motion.camera_centric_movement.downward.has_downward_wrt_camera": {
+    "label": "cam_motion.camera_centric_movement.downward.has_downward_wrt_camera",
+    "label_name": "Has Downward Movement (Relative to Camera)",
+    "definition": "Does the camera move downward (not tilting down) with respect to the initial frame?"
+  },
+  "cam_motion.camera_centric_movement.zoom_in.has_zoom_in": {
+    "label": "cam_motion.camera_centric_movement.zoom_in.has_zoom_in",
+    "label_name": "Has Zoom In (Relative to Camera)",
+    "definition": "Does the camera zoom in rather than physically moving forward?"
+  },
+  "cam_motion.camera_centric_movement.roll_counterclockwise.has_roll_counterclockwise": {
+    "label": "cam_motion.camera_centric_movement.roll_counterclockwise.has_roll_counterclockwise",
+    "label_name": "Has Counterclockwise Roll Movement",
+    "definition": "Does the camera roll counterclockwise in the scene?"
+  },
+  "cam_motion.camera_centric_movement.upward.has_upward_wrt_camera": {
+    "label": "cam_motion.camera_centric_movement.upward.has_upward_wrt_camera",
+    "label_name": "Has Upward Movement (Relative to Camera)",
+    "definition": "Does the camera move upward (not tilting up) with respect to the initial frame?"
+  },
+  "cam_motion.camera_centric_movement.roll_clockwise.has_roll_clockwise": {
+    "label": "cam_motion.camera_centric_movement.roll_clockwise.has_roll_clockwise",
+    "label_name": "Has Clockwise Roll Movement",
+    "definition": "Does the camera roll clockwise in the scene?"
+  },
+  "cam_motion.ground_centric_movement.forward.only_forward_wrt_ground_birds_worms_included": {
+    "label": "cam_motion.ground_centric_movement.forward.only_forward_wrt_ground_birds_worms_included",
+    "label_name": "Only Forward Movement (Relative to Ground, Bird\u2019s/Worm\u2019s Eye Views Included)",
+    "definition": "Does the camera move only forward (not zooming in) in the scene, or only northward in a bird's eye view, or only southward in a worm's eye view?"
+  },
+  "cam_motion.object_centric_movement.aerial_tracking_shot": {
+    "label": "cam_motion.object_centric_movement.aerial_tracking_shot",
+    "label_name": "Aerial Tracking Shot",
+    "definition": "Does the camera track the subject from above?"
+  },
+  "cam_motion.has_motion_blur": {
+    "label": "cam_motion.has_motion_blur",
+    "label_name": "Has Motion Blur Effect",
+    "definition": "Does the video contain noticeable motion blur?"
+  },
+  "cam_motion.object_centric_movement.side_tracking_shot_rightward": {
+    "label": "cam_motion.object_centric_movement.side_tracking_shot_rightward",
+    "label_name": "Side Tracking Shot (Rightward)",
+    "definition": "Is it a side-tracking shot where the camera moves right to follow the subject?"
+  },
+  "cam_motion.object_centric_movement.pan_tracking_shot": {
+    "label": "cam_motion.object_centric_movement.pan_tracking_shot",
+    "label_name": "Pan Tracking Shot",
+    "definition": "Does the camera pan to track the subjects?"
+  },
+  "cam_motion.object_centric_movement.tracking_subject_larger_size": {
+    "label": "cam_motion.object_centric_movement.tracking_subject_larger_size",
+    "label_name": "Tracking Shot: Subject Larger",
+    "definition": "Does the subject look larger during the tracking shot?"
+  },
+  "cam_motion.object_centric_movement.tail_tracking_shot": {
+    "label": "cam_motion.object_centric_movement.tail_tracking_shot",
+    "label_name": "Tail Tracking Shot",
+    "definition": "Is it a tracking shot with the camera following behind the subject?"
+  },
+  "cam_motion.object_centric_movement.lead_tracking_shot": {
+    "label": "cam_motion.object_centric_movement.lead_tracking_shot",
+    "label_name": "Lead Tracking Shot",
+    "definition": "Is it a tracking shot with the camera moving ahead of the subject?"
+  },
+  "cam_motion.camera_centric_movement.forward.only_forward_wrt_camera": {
+    "label": "cam_motion.camera_centric_movement.forward.only_forward_wrt_camera",
+    "label_name": "Only Forward Movement (Relative to Camera)",
+    "definition": "Does the camera move only forward (not zooming in) with respect to the initial frame?"
+  },
+  "cam_motion.ground_centric_movement.backward.only_backward_wrt_ground_birds_worms_included": {
+    "label": "cam_motion.ground_centric_movement.backward.only_backward_wrt_ground_birds_worms_included",
+    "label_name": "Only Backward Movement (Relative to Ground, Bird's/Worm's Eye Views Included)",
+    "definition": "Does the camera move only backward (not zooming out) in the scene, or only southward in a bird's eye view, or only northward in a worm's eye view?"
+  },
+  "cam_motion.object_centric_movement.tracking_subject_smaller_size": {
+    "label": "cam_motion.object_centric_movement.tracking_subject_smaller_size",
+    "label_name": "Tracking Shot: Subject Smaller",
+    "definition": "Does the subject look smaller during the tracking shot?"
+  },
+  "cam_motion.camera_centric_movement.rightward.only_rightward": {
+    "label": "cam_motion.camera_centric_movement.rightward.only_rightward",
+    "label_name": "Only Rightward Movement",
+    "definition": "Does the camera only move right in the scene?"
+  },
+  "cam_motion.camera_centric_movement.zoom_out.only_zoom_out": {
+    "label": "cam_motion.camera_centric_movement.zoom_out.only_zoom_out",
+    "label_name": "Only Zoom Out (Relative to Camera)",
+    "definition": "Is zooming out the only motion in this shot, without other camera movement?"
+  },
+  "cam_motion.object_centric_movement.side_tracking_shot_leftward": {
+    "label": "cam_motion.object_centric_movement.side_tracking_shot_leftward",
+    "label_name": "Side Tracking Shot (Leftward)",
+    "definition": "Is it a side-tracking shot where the camera moves left to follow the subject?"
+  },
+  "cam_motion.camera_centric_movement.zoom_in.only_zoom_in": {
+    "label": "cam_motion.camera_centric_movement.zoom_in.only_zoom_in",
+    "label_name": "Only Zoom In (Relative to Camera)",
+    "definition": "Is zooming in the only motion in this shot, without other camera movement?"
+  },
+  "cam_motion.camera_centric_movement.backward.only_backward_wrt_camera": {
+    "label": "cam_motion.camera_centric_movement.backward.only_backward_wrt_camera",
+    "label_name": "Only Backward Movement (Relative to Camera)",
+    "definition": "Does the camera move only backward (not zooming out) with respect to the initial frame?"
+  },
+  "cam_motion.ground_centric_movement.downward.only_downward_wrt_ground_birds_worms_included": {
+    "label": "cam_motion.ground_centric_movement.downward.only_downward_wrt_ground_birds_worms_included",
+    "label_name": "Only Downward Movement (Relative to Ground, Bird's/Worm's Eye Views Included)",
+    "definition": "Does the camera move only downward (not tilting down) in the scene, or only westward in a bird's eye view, or only eastward in a worm's eye view?"
+  },
+  "cam_motion.object_centric_movement.arc_tracking_shot": {
+    "label": "cam_motion.object_centric_movement.arc_tracking_shot",
+    "label_name": "Arc Tracking Shot",
+    "definition": "Does the camera follow the subject while moving in an arc?"
+  },
+  "cam_motion.camera_centric_movement.pan_left.only_pan_left": {
+    "label": "cam_motion.camera_centric_movement.pan_left.only_pan_left",
+    "label_name": "Only Pan Left Movement",
+    "definition": "Does the camera only pan from right to left?"
+  },
+  "cam_motion.camera_centric_movement.leftward.only_leftward": {
+    "label": "cam_motion.camera_centric_movement.leftward.only_leftward",
+    "label_name": "Only Leftward Movement",
+    "definition": "Does the camera only move left in the scene?"
+  },
+  "cam_motion.camera_centric_movement.pan_right.only_pan_right": {
+    "label": "cam_motion.camera_centric_movement.pan_right.only_pan_right",
+    "label_name": "Only Pan Right Movement",
+    "definition": "Does the camera only pan from left to right?"
+  },
+  "cam_motion.object_centric_movement.tilt_tracking_shot": {
+    "label": "cam_motion.object_centric_movement.tilt_tracking_shot",
+    "label_name": "Tilt Tracking Shot",
+    "definition": "Does the camera tilt to track the subjects?"
+  },
+  "cam_motion.camera_centric_movement.downward.only_downward_wrt_camera": {
+    "label": "cam_motion.camera_centric_movement.downward.only_downward_wrt_camera",
+    "label_name": "Only Downward Movement (Relative to Camera)",
+    "definition": "Does the camera only move downward (not tilting down) with respect to the initial frame?"
+  },
+  "cam_motion.arc_crane_movement.crane_up.has_crane_up": {
+    "label": "cam_motion.arc_crane_movement.crane_up.has_crane_up",
+    "label_name": "Has Crane Up Movement",
+    "definition": "Is the camera performing a crane up movement?"
+  },
+  "cam_motion.camera_centric_movement.tilt_down.only_tilt_down": {
+    "label": "cam_motion.camera_centric_movement.tilt_down.only_tilt_down",
+    "label_name": "Only Tilt Down Movement",
+    "definition": "Does the camera only tilt down in the scene?"
+  },
+  "cam_motion.camera_centric_movement.tilt_up.only_tilt_up": {
+    "label": "cam_motion.camera_centric_movement.tilt_up.only_tilt_up",
+    "label_name": "Only Tilt Up Movement",
+    "definition": "Does the camera only tilt up in the scene?"
+  },
+  "cam_motion.has_frame_freezing": {
+    "label": "cam_motion.has_frame_freezing",
+    "label_name": "Has Frame Freezing Effect",
+    "definition": "Does the video contain a frame freeze effect at any point?"
+  },
+  "cam_motion.ground_centric_movement.upward.only_upward_wrt_ground_birds_worms_included": {
+    "label": "cam_motion.ground_centric_movement.upward.only_upward_wrt_ground_birds_worms_included",
+    "label_name": "Only Upward Movement (Relative to Ground, Bird's/Worm's Eye Views Included)",
+    "definition": "Does the camera move only upward (not tilting up) in the scene, or only eastward in a bird's eye view, or only westward in a worm's eye view?"
+  },
+  "cam_motion.dolly_zoom_movement.has_dolly_out_zoom_in": {
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_out_zoom_in",
+    "label_name": "Has Dolly Out and Zoom In Movement",
+    "definition": "Does the shot feature a dolly zoom effect with the camera moving backward and zooming in?"
+  },
+  "cam_motion.camera_centric_movement.upward.only_upward_wrt_camera": {
+    "label": "cam_motion.camera_centric_movement.upward.only_upward_wrt_camera",
+    "label_name": "Only Upward Movement (Relative to Camera)",
+    "definition": "Does the camera only move upward (not tilting up) with respect to the initial frame?"
+  },
+  "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out": {
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "label_name": "Has Dolly In and Zoom Out Movement",
+    "definition": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?"
+  },
+  "cam_motion.arc_crane_movement.crane_down.has_crane_down": {
+    "label": "cam_motion.arc_crane_movement.crane_down.has_crane_down",
+    "label_name": "Has Crane Down Movement",
+    "definition": "Is the camera performing a crane down movement?"
+  },
+  "cam_motion.object_centric_movement.front_side_tracking_shot": {
+    "label": "cam_motion.object_centric_movement.front_side_tracking_shot",
+    "label_name": "Front-Side Tracking Shot",
+    "definition": "Is it a tracking shot with the camera leading from the front and to the side of the subject?"
+  },
+  "cam_motion.object_centric_movement.rear_side_tracking_shot": {
+    "label": "cam_motion.object_centric_movement.rear_side_tracking_shot",
+    "label_name": "Rear-Side Tracking Shot",
+    "definition": "Is it a tracking shot with the camera following behind and to the side of the subject?"
+  },
+  "cam_motion.camera_centric_movement.roll_clockwise.only_roll_clockwise": {
+    "label": "cam_motion.camera_centric_movement.roll_clockwise.only_roll_clockwise",
+    "label_name": "Only Clockwise Roll Movement",
+    "definition": "Does the camera only roll clockwise in the scene?"
+  },
+  "cam_motion.camera_centric_movement.roll_counterclockwise.only_roll_counterclockwise": {
+    "label": "cam_motion.camera_centric_movement.roll_counterclockwise.only_roll_counterclockwise",
+    "label_name": "Only Counterclockwise Roll Movement",
+    "definition": "Does the camera only roll counterclockwise in the scene?"
+  }
+}

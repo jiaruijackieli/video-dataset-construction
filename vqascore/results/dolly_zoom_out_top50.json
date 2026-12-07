@@ -1,0 +1,302 @@
+[
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13073502.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9999542236328125
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13781535.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9999539852142334
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14414925.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.999941349029541
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14415108.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9998908042907715
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13189582.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9998581409454346
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12898054.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9997686743736267
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13057504.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.999768078327179
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14328127.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9997677206993103
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12052160.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9997369647026062
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14192622.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9997022747993469
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14051814.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9996193647384644
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12104670.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.999567449092865
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12054403.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9994460940361023
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14394993.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9994449019432068
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12208336.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9993717074394226
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14310586.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.999371349811554
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14192050.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9992832541465759
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13179257.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9991918206214905
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14416184.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9991914629936218
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13095434.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.999086856842041
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13509406.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9990863800048828
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12115545.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9990839958190918
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12144273.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9990804195404053
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13033569.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9988284707069397
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14193247.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9988275170326233
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_11745141.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9986733198165894
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13818896.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9986733198165894
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14269241.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9986679553985596
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14202077.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9986671209335327
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14308393.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9984936714172363
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14311938.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9984910488128662
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12144462.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9980692267417908
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14285511.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9978159666061401
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12033744.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9978156089782715
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12416546.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9978154897689819
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13761914.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9978131055831909
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13784412.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9975180625915527
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14410070.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9971950054168701
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13762866.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9968104958534241
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12047768.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9968005418777466
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12184946.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9964033365249634
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14411819.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9963985681533813
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_12136836.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9953816533088684
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13095698.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9947709441184998
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14208474.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.994060218334198
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_14294205.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9940599799156189
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13060193.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9933039546012878
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13616771.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9932959675788879
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13073774.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9923978447914124
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/random/batch_1/adobe_stock_13756595.mp4",
+    "label": "cam_motion.dolly_zoom_movement.has_dolly_in_zoom_out",
+    "question": "Does the shot feature a dolly zoom effect with the camera moving forward and zooming out?Please only answer Yes or No.",
+    "score": 0.9913854598999023
+  }
+]

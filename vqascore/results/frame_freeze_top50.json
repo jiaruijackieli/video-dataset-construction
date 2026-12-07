@@ -1,0 +1,302 @@
+[
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11741965.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9925740957260132
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12029401.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9885427951812744
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11627608.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9879680871963501
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11723621.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9857789278030396
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11670041.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9844235777854919
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11986521.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9833248853683472
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12373852.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9796187877655029
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12327150.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9789180159568787
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13921775.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9788591861724854
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14153545.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9782878756523132
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13185277.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.976858377456665
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11985051.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9745022654533386
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11964744.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9734912514686584
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12012065.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9724823832511902
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14231587.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9722388386726379
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11691877.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9699631333351135
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11723153.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9699605703353882
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11939353.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9696674942970276
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11742221.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9670317769050598
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13788452.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9657571315765381
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13917263.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9649056792259216
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13081864.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9646692872047424
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11832259.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9633979797363281
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14395901.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9595568180084229
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14465744.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9588213562965393
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13311027.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.957193911075592
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12854982.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9559411406517029
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11920935.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9548062682151794
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12327398.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.950978696346283
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13793493.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9499729871749878
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14356968.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9488168954849243
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12190638.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9484712481498718
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14119108.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.946550726890564
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14332582.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9459472298622131
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13112846.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9459103345870972
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11956758.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9442200660705566
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11660794.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9429716467857361
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12154188.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9399495720863342
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14148581.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9380164742469788
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14272277.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9357963800430298
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12011954.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9350292086601257
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12025301.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9333648085594177
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14389228.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9316612482070923
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11670360.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9315923452377319
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12228855.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9308574199676514
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12128240.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9298505783081055
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12232646.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9290657639503479
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14011760.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9287630915641785
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14217317.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9280497431755066
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11672094.mp4",
+    "label": "cam_motion.has_frame_freezing",
+    "question": "Does the video contain a frame freeze effect at any point?Please only answer Yes or No.",
+    "score": 0.9272723197937012
+  }
+]

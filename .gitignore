@@ -1,0 +1,37 @@
+# media and downloads
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4a
+downloads/
+!pizzadeck/downloads/
+pizzadeck/downloads/*
+!pizzadeck/downloads/.gitkeep
+video_data/
+filtered/
+thumbnails/
+debug_html/
+scratch/
+
+# tool outputs
+scraping_vis/scraped-data.json
+scraping_vis/data/
+ignore_list/
+input*.json
+*_scored.json
+
+# secrets / local config
+*cookies*.json
+.env
+*.token
+
+# python / os
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+*.log

@@ -1,0 +1,39 @@
+{
+  "query": "digital art",
+  "requested_count": 10,
+  "created_at": "2025-08-14 22:57:51",
+  "total_videos_downloaded": 10,
+  "search_parameters": {
+    "max_duration_seconds": null,
+    "min_duration_seconds": null,
+    "max_size_bytes": null,
+    "exclude_title_patterns": [],
+    "sample_from": null,
+    "intended_label": null,
+    "exclude_ai_generated": true,
+    "only_ai_generated": false
+  },
+  "last_updated": "2025-08-14 22:58:15",
+  "last_download_session": {
+    "requested_count": 10,
+    "new_downloads": 10,
+    "videos_processed": 10,
+    "videos_filtered_out": 0,
+    "search_attempts": 1,
+    "existing_videos_at_start": 0,
+    "max_search_attempts_reached": false,
+    "session_timestamp": "2025-08-14 22:58:15"
+  },
+  "video_title_mappings": {
+    "1306059594": "Abstract background with dynamic flowing waves of purple and blue, creating a vibrant and futuristic atmosphere, perfect for creative designs or digit",
+    "616213321": "Abstract digital glitch effect with noise looped background. Error signal loop. Virus code and software hack concept. Cyber security",
+    "988693850": "A vibrant, immersive art installation with colorful digital displays and reflections.",
+    "1277058160": "Virtual studio set with large led wall displaying abstract graphics",
+    "1085236609": "Colorful swirling patterns in abstract digital art",
+    "1203434041": "Creative graphic designer, a young woman in her late 20s, working on a high-resolution digital project in a modern, well-lit studio.",
+    "1234678681": "Solid dark blue background with subtle shading variations suitable for graphic design projects, presentations, websites, and digital art creations.",
+    "1439494861": "Abstract design with blue and purple blurred circles on a dark blue background. Suitable for backgrounds, digital art, or concept backgrounds.",
+    "734892265": "Communication network video elements from social media, trends, viral clips, gaming, business, applications, IoT, concept art of digital worlds animat",
+    "1194733991": "Abstract stop motion graphic with green screen grunge halftone dot overlay for creative backgrounds"
+  }
+}

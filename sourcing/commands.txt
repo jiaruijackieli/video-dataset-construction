@@ -1,0 +1,3 @@
+python youtube_channel_downloader.py "https://www.youtube.com/@breakingbad/videos" --quality 4k --threads 16
+
+python split_videos_to_clips.py downloads/theclipof --workers 8

@@ -1,0 +1,302 @@
+[
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14389228.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9881982207298279
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13788452.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9855793714523315
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11985051.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9854464530944824
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11741965.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9847620725631714
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11627608.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9823592305183411
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14395901.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.979943573474884
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14478130.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9793708324432373
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13185277.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9757149815559387
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14231587.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9744910597801208
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11964744.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9727454781532288
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13928976.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9726973176002502
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11937550.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.971347987651825
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11660631.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9707001447677612
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12029401.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9698466658592224
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11670041.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9645096063613892
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14119108.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9642550349235535
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11660781.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9625908732414246
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14089113.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9604012966156006
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12047885.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9581484794616699
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11674134.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9574241638183594
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11742221.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.955007016658783
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14098962.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9543096423149109
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13524611.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9508813619613647
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14153545.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9505710601806641
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12171664.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9496721625328064
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11956758.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9483583569526672
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11919695.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.946648895740509
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12233159.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9454784393310547
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13962812.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9449198246002197
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14326250.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9413163065910339
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13311027.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.939568042755127
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12232646.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9393399357795715
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14516963.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9388313293457031
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11670786.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.937613844871521
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12030787.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9335356950759888
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13199150.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.933305561542511
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14155853.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9331219792366028
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12012065.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9331026673316956
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12027605.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9328125715255737
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11964936.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9310919642448425
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13428871.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9307591915130615
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12154188.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9296355247497559
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12373852.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9273477792739868
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12229736.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9273468255996704
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12030357.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9269089102745056
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_11691877.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9260449409484863
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14356968.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9227916598320007
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_14106000.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9225963950157166
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_12231800.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9209282994270325
+  },
+  {
+    "video": "https://huggingface.co/datasets/jackieyayqli/vqascore/resolve/main/adobe_stock_13795265.mp4",
+    "label": "cam_motion.has_motion_blur",
+    "question": "Does the video contain noticeable motion blur?Please only answer Yes or No.",
+    "score": 0.9208723902702332
+  }
+]
