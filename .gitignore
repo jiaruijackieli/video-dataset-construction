@@ -35,3 +35,7 @@ venv/
 *.egg-info/
 .DS_Store
 *.log
+
+# SAV activations and fitted models
+sav/acts/
+*.pt

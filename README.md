@@ -13,6 +13,7 @@ built around casting a wide net cheaply and then narrowing down:
 sourcing/      YouTube channels/playlists -> scene-split clips
 scraping/      Adobe Stock search -> preview clips + metadata, CLIP filtering
 vqascore/      score every clip against a camera-motion question on GPUs
+sav/           few-shot Sparse Attention Vector classifiers from verified clips
 scraping_vis/  local dashboard: browse clips, rank by score, label yes/no
 labeling/      push the shortlisted clips into Label Pizza for verification
 pizzadeck/     a ShotDeck-style browser for the final clip library
@@ -34,6 +35,10 @@ pizzadeck/     a ShotDeck-style browser for the final clip library
    question per label, e.g. "Does the shot feature a dolly zoom effect with
    the camera moving forward and zooming out?". Inputs are split across GPUs
    and merged back into one scored JSON.
+   `sav/` is the few-shot alternative. Once a label has ~20 verified yes/no
+   clips, it picks the handful of Qwen2.5-VL attention heads that separate
+   them (Sparse Attention Vectors, Mitra et al. 2024) and ranks the rest of
+   the pool by head votes. It can be compared against VQAScore on the same clips.
 4. **Review.** `scraping_vis/` loads the scored JSON next to the clips,
    sorts them by score and lets you mark yes/no quickly. It also estimates
    the true-positive rate per score bucket, which helps when picking a cutoff.
